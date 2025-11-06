@@ -1,0 +1,6 @@
+balance_range,num_clients
+"0_Negative balance",210
+"1_Under 25k",5062
+2_25k-50k,13
+3_50k-75k,2
+"4_Above 75k",2
